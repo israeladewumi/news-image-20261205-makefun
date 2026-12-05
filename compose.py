@@ -186,7 +186,7 @@ def main():
     bottom_y = max(left_end, right_end) + 8
     ukraine_w = 580
     ukraine_end = story_block(
-        MARGIN, bottom_y, ukraine_w, 90, UKRAINE_ART,
+        MARGIN, bottom_y, ukraine_w, 70, UKRAINE_ART,
         "WAR IN UKRAINE",
         "RUSSIAN STRIKES KILL AT LEAST 12 IN UKRAINE",
         "Missiles and 123 drones were launched overnight into "
@@ -196,9 +196,9 @@ def main():
 
     gambia_x = MARGIN + ukraine_w + 18
     gambia_w = PAGE - MARGIN - gambia_x
-    gambia_panel(gambia_x, bottom_y, gambia_w, 90)
+    gambia_panel(gambia_x, bottom_y, gambia_w, 70)
     gambia_end = story_block(
-        gambia_x, bottom_y, gambia_w, 90, None,
+        gambia_x, bottom_y, gambia_w, 70, None,
         "ELECTION",
         "GAMBIA VOTES AS BARROW SEEKS THIRD TERM",
         "Some 1.1 million registered voters chose by dropping "
