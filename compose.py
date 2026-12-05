@@ -200,8 +200,8 @@ def main():
         gambia_x, bottom_y, gambia_w, 90, None,
         "ELECTION",
         "GAMBIA VOTES AS BARROW SEEKS THIRD TERM",
-        "About 1.1 million voters dropped marbles into drums "
-        "to choose a president; results were expected on Sunday.",
+        "About 1.1 million voters dropped marbles into drums; "
+        "results were expected on Sunday night.",
         head_size=22, cap_size=17,
     )
 

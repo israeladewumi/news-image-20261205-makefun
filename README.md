@@ -20,7 +20,7 @@ Entry for the make.fun bounty
 - **Russian strikes kill at least 12 in Ukraine** — missiles and 123
   drones hit Kyiv and the Kaniv dam overnight into Saturday
 - **Gambia votes as Barrow seeks third term** — about 1.1 million
-  voters dropped marbles into drums; results expected on Sunday
+  voters dropped marbles into drums; results expected Sunday night
 
 Plus a Saturday ticker: the Fujian tunnel fire that killed 26; Saudi
 air defences downing a Houthi missile and drone aimed at Riyadh; and
