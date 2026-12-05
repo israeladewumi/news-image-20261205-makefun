@@ -158,8 +158,9 @@ def main():
         MARGIN, 112, CONTENT_W, 156, HORMUZ_ART,
         "LEAD STORY · GULF CRISIS",
         "TANKERS HIT OFF UAE; IRAN CLAIMS F-16 FRIENDLY FIRE",
-        "Two tankers were struck on Saturday near Fujairah and Dibba. "
-        "The US says its F-16 pilot was rescued off Oman; the cause is under investigation.",
+        "One tanker was hit early Saturday off Fujairah; a Friday strike off Dibba "
+        "was also reported. The US says its F-16 pilot was rescued off Oman; "
+        "the cause is under investigation.",
         head_size=30, cap_size=19, focus_y=0.72,
     )
 
@@ -169,7 +170,7 @@ def main():
         MARGIN, row_y, col_w, 98, MINE_ART,
         "HOSTAGE CRISIS",
         "FIVE KILLED, HOSTAGES HELD AT PAKISTAN MINE",
-        "Militants seized about two dozen hostages, including foreigners, "
+        "Militants held about two dozen hostages, including foreigners, "
         "at the Reko Diq copper-gold mine as forces secured more than 950 people.",
         head_size=24, cap_size=18, focus_y=0.55,
     )
@@ -188,8 +189,8 @@ def main():
         MARGIN, bottom_y, ukraine_w, 90, UKRAINE_ART,
         "WAR IN UKRAINE",
         "RUSSIAN STRIKES KILL AT LEAST 12 IN UKRAINE",
-        "Missiles and 123 drones hit Kyiv and the Kaniv dam "
-        "overnight into Saturday, officials said.",
+        "Missiles and 123 drones were launched overnight into "
+        "Saturday; ballistic missiles hit Kyiv and the Kaniv dam.",
         head_size=24, cap_size=18, focus_y=0.45,
     )
 
@@ -200,17 +201,18 @@ def main():
         gambia_x, bottom_y, gambia_w, 90, None,
         "ELECTION",
         "GAMBIA VOTES AS BARROW SEEKS THIRD TERM",
-        "About 1.1 million voters dropped marbles into drums; "
-        "results were expected on Sunday night.",
+        "Some 1.1 million registered voters chose by dropping "
+        "marbles into drums; results were expected Sunday night.",
         head_size=22, cap_size=17,
     )
 
     ticker_y = max(ukraine_end, gambia_end) + 8
     pen.line([MARGIN, ticker_y, PAGE - MARGIN, ticker_y], fill=INK, width=2)
     ticker = (
-        "ALSO ON SATURDAY — Fujian tunnel fire kills 26, the world's deadliest in years  ·  "
+        "ALSO REPORTED SATURDAY — Late-Friday Fujian tunnel fire kills 26, "
+        "the world's deadliest in years  ·  "
         "Saudi air defences down a Houthi missile and drone aimed at Riyadh  ·  "
-        "At least 30 killed in Plateau village attacks in Nigeria"
+        "Thu–Fri Plateau attacks kill at least 50, groups said Saturday"
     )
     ticker_font = load_font(SANS_BOLD, 16)
     ticker_y += 7
